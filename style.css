@@ -1,0 +1,414 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  height: auto;
+  padding-top: 50px;
+  overflow-y: visible;
+  gap: 20px;
+}
+
+@font-face {
+  font-family: Barlow-Bold;
+  src: url(fonts/Barlow-Black.ttf);
+}
+
+@font-face {
+  font-family: Barlow;
+  src: url(fonts/Barlow-Regular.ttf);
+}
+
+.container1 {
+  display: block;
+  align-self: center;
+  width: 60%;
+  justify-self: center;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.container2 {
+  display: flex;
+  align-self: center;
+  width: 60%;
+  height: 20%;
+  justify-content: space-between;
+}
+
+.container3 {
+  display: flex;
+  align-self: center;
+  width: 60%;
+  height: 20%;
+  gap: 40px;
+  align-content: center;
+}
+
+.container2Text {
+  display: flex;
+  height: 70%;
+  align-self: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.container3Text {
+  display: flex;
+  height: 70%;
+  align-self: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.preOrderButton {
+  cursor: pointer;
+  width: 160px;
+  height: 48px;
+  border-radius: 8px;
+  background-color: #e8eff2;
+  border: 0;
+  font-family: Barlow;
+  font-weight: 700;
+  font-size: 16px;
+  position: absolute;
+  right: 0;
+}
+
+.preOrderButton2 {
+  cursor: pointer;
+  width: 160px;
+  border-radius: 8px;
+  background-color: #f16718;
+  border: 0;
+  font-family: Barlow;
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+  height: 56px;
+}
+
+.preorderSection {
+  width: 100%;
+  height: 22%;
+  display: flex;
+  flex-direction: row;
+  align-content: center;
+  gap: 50px;
+}
+
+.releaseText {
+  font-family: Barlow;
+  color: #7b8bad;
+  font-size: 12px;
+  align-self: center;
+  justify-self: center;
+}
+
+.keyboardImage1 {
+  height: 71%;
+  width: 48%;
+  align-self: center;
+  max-width: fit-content;
+  max-height: fit-content;
+}
+.keyboardImage2 {
+  height: 71%;
+  width: 48%;
+  align-self: center;
+  max-width: fit-content;
+  max-height: fit-content;
+}
+.keyboardImage3 {
+  height: 71%;
+  width: 48%;
+  align-self: center;
+  max-width: fit-content;
+  max-height: fit-content;
+}
+
+.TitleText {
+  font-family: Barlow-Bold;
+  color: #162542;
+  font-weight: bolder;
+  font-size: 42px;
+  display: inline-block;
+  width: 197px;
+  height: 112px;
+}
+
+.descriptionText {
+  font-family: Barlow;
+  color: #7b8bad;
+  font-size: 15px;
+  width: 370px;
+}
+
+.preOrderButton:hover {
+  background-color: #162542;
+  color: white;
+}
+
+.preOrderButton2:hover {
+  background-color: #ff9b62;
+}
+
+.container4 {
+  display: flex;
+  align-self: center;
+  width: 60%;
+  height: 20%;
+  gap: 20px;
+  align-content: center;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.iconContainer {
+  display: flex;
+  width: 25%;
+  flex-direction: column;
+  justify-content: left;
+  gap: 20px;
+}
+
+.iconIcon {
+  max-height: fit-content;
+  max-width: fit-content;
+  width: 65px;
+}
+
+.iconContainerText {
+  font-family: Barlow-Bold;
+  color: #162542;
+  font-size: 24px;
+  font-weight: 700;
+  width: 215px;
+}
+
+.descriptionTextForIcons {
+  font-family: Barlow;
+  font-size: 13px;
+  color: #7b8bad;
+  width: 80%;
+}
+
+.bottomText {
+  font-family: Barlow-Bold;
+  width: 300px;
+  font-weight: 400;
+  align-self: center;
+  color: #7b8bad;
+
+  height: 100px;
+
+  padding-top: 50px;
+}
+
+@media (max-width: 1279px) {
+  .keyboardImage1 {
+    height: 24%;
+    width: 59%;
+  }
+
+  .iconIcon {
+    width: 46px;
+  }
+
+  .iconContainerText {
+    font-size: 16px;
+  }
+
+  .TitleText {
+    font-size: 36px;
+    height: 100px;
+  }
+
+  body {
+    gap: 40px;
+  }
+
+  .container3 {
+    flex-wrap: wrap;
+  }
+
+  .container3Text {
+    flex-direction: row;
+  }
+
+  .descriptionText {
+    font-size: 15px;
+    width: 400px;
+  }
+}
+
+@media (max-width: 769px) {
+  .keyboardImage1 {
+    height: 24%;
+    width: 59%;
+  }
+
+  .container1 {
+    width: 90%;
+  }
+  .container2 {
+    width: 90%;
+  }
+  .container3 {
+    width: 90%;
+  }
+  .container4 {
+    width: 90%;
+  }
+
+  .keyboardImage2 {
+    width: 32%;
+    height: 49%;
+  }
+
+  .keyboardImage3 {
+    height: 71%;
+    width: 56%;
+  }
+
+  .container4 {
+    gap: 86px;
+    justify-content: left;
+    flex-wrap: wrap;
+  }
+
+  .iconIcon {
+    width: 46px;
+  }
+
+  .iconContainerText {
+    font-size: 16px;
+  }
+
+  .TitleText {
+    font-size: 36px;
+    height: 100px;
+  }
+
+  body {
+    gap: 40px;
+  }
+
+  .container3 {
+    flex-wrap: wrap;
+  }
+
+  .container3Text {
+    flex-direction: row;
+  }
+
+  .descriptionText {
+    font-size: 15px;
+    width: 400px;
+  }
+}
+
+@media (max-width: 350px) {
+  .keyboardImage1 {
+    height: 36%;
+    width: 82%;
+    position: absolute;
+    top: 550px;
+    right: -20px;
+  }
+
+  .container1 {
+    width: 90%;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .container2 {
+    width: 90%;
+    flex-wrap: wrap;
+    height: 700px;
+  }
+  .container3 {
+    width: 110%;
+  }
+  .container4 {
+    width: 90%;
+  }
+
+  .keyboardImage2 {
+    width: 32%;
+    height: 49%;
+  }
+
+  .keyboardImage3 {
+    height: 71%;
+    width: 56%;
+  }
+
+  .container4 {
+    gap: 200px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .iconIcon {
+    width: 46px;
+  }
+
+  .iconContainerText {
+    font-size: 16px;
+    width: 100px;
+    text-align: center;
+  }
+
+  .TitleText {
+    font-size: 36px;
+    height: 100px;
+  }
+
+  .iconContainer {
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+  }
+
+  body {
+    gap: 40px;
+    overflow-x: hidden;
+  }
+
+  .container3 {
+    flex-wrap: wrap;
+    padding-right: 30px;
+  }
+
+  .container3Text {
+    flex-direction: column;
+    align-self: center;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-left: 60px;
+  }
+
+  .descriptionText {
+    font-size: 15px;
+    width: 400px;
+  }
+  .preorderSection {
+    height: 11%;
+  }
+
+  .descriptionTextForIcons {
+    text-align: center;
+  }
+
+  .bottomText {
+    font-size: 13px;
+    text-align: center;
+  }
+}
